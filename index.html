@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0F3328">
-<title>Ami &amp; Amit · Wedding Invitation</title>
-<meta name="description" content="Ami and Amit are getting married on Saturday, 13 February 2027 in Rajkot, Gujarat. You are invited.">
+<title>Hetvi &amp; Yash · Wedding Invitation</title>
+<meta name="description" content="Hetvi and Yash are getting married on Friday, 16 April 2027 in Bhavnagar, Gujarat. You are invited.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ami &amp; Amit are getting married">
-<meta property="og:description" content="Saturday, 13 February 2027 in Rajkot, Gujarat. Open the invitation to see the photos, the plan and to RSVP.">
+<meta property="og:title" content="Hetvi &amp; Yash are getting married">
+<meta property="og:description" content="15–16 April 2027 in Bhavnagar, Gujarat. Open the invitation to see the photos, the plan and to RSVP.">
 <meta property="og:image" content="images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -506,10 +506,11 @@ footer{background:#0A1F18;color:#8FA59A;font-size:14px;text-align:center;padding
    ===================================================================== */
 const CONFIG = {
   defaultLang: "gu",
-  weddingAt: "2027-02-13T11:30:00+05:30",       // countdown + calendar month
-  mapsLink: "https://www.google.com/maps/search/?api=1&query=7Q76%2BQMR%2C+Field+Marshal+Rd%2C+Mota+Mava%2C+Rajkot%2C+Gujarat+360005",
-  whatsapp: "[91XXXXXXXXXX]",                    // RSVP number with country code, digits only, e.g. "919876543210"
-  music: "audio/music.mp3",                      // optional; if missing, a built-in tune plays
+  weddingAt: "2027-04-16T10:45:00+05:30",       // countdown + calendar month
+  mapsLink: "https://www.google.com/maps/search/?api=1&query=Waghawadi+Road%2C+Bhavnagar%2C+Gujarat+364001",
+  whatsapp: "",                                  // family's RSVP number, country code + digits, e.g. "919876543210".
+                                                 // Left empty, WhatsApp opens with the reply typed and the guest picks the chat.
+  music: "",                                     // "" = built-in bell tune. To use a recording, put it in audio/ and write "audio/music.mp3".
   tz: "Asia/Kolkata",
   frames: [ // film strip photos, in story order
     { img: "images/02-frame-first-meet", en: "Where it began", gu: "જ્યાં વાતની શરૂઆત થઈ" },
@@ -519,86 +520,86 @@ const CONFIG = {
     { img: "images/06-frame-families",   en: "Two families, one table", gu: "બે પરિવાર, એક પંગત" }
   ],
   events: [
-    { icon: "haldi", start: "2027-02-12T10:00", end: "2027-02-12T12:00", wear: "#E2AE3A",
-      en: { name: "Haldi", day: "Friday, 12 February", time: "10 in the morning", wear: "Wear something yellow" },
-      gu: { name: "પીઠી", day: "શુક્રવાર, ૧૨ ફેબ્રુઆરી", time: "સવારે ૧૦:૦૦ વાગ્યે", wear: "પીળા રંગનાં વસ્ત્રો" } },
-    { icon: "mehendi", start: "2027-02-12T19:00", end: "2027-02-12T23:00", wear: "#C93A63",
-      en: { name: "Mehendi & Sangeet", day: "Friday, 12 February", time: "7 in the evening", wear: "Pink or green, and dancing shoes" },
-      gu: { name: "મહેંદી અને સંગીત", day: "શુક્રવાર, ૧૨ ફેબ્રુઆરી", time: "સાંજે ૭:૦૦ વાગ્યે", wear: "ગુલાબી કે લીલા રંગનાં વસ્ત્રો" } },
-    { icon: "mandap", start: "2027-02-13T11:00", end: "2027-02-13T14:00", wear: "#A8233F",
-      en: { name: "Hast Melap", day: "Saturday, 13 February", time: "11 in the morning, lunch after", wear: "Traditional wear" },
-      gu: { name: "હસ્તમેળાપ", day: "શનિવાર, ૧૩ ફેબ્રુઆરી", time: "સવારે ૧૧:૦૦ વાગ્યે, પછી ભોજન", wear: "પરંપરાગત પોશાક" } }
+    { icon: "haldi", start: "2027-04-15T10:00", end: "2027-04-15T12:00", wear: "#E2AE3A",
+      en: { name: "Haldi", day: "Thursday, 15 April", time: "10 in the morning", wear: "Wear something yellow" },
+      gu: { name: "પીઠી", day: "ગુરુવાર, ૧૫ એપ્રિલ", time: "સવારે ૧૦:૦૦ વાગ્યે", wear: "પીળા રંગનાં વસ્ત્રો" } },
+    { icon: "mehendi", start: "2027-04-15T19:00", end: "2027-04-15T23:00", wear: "#C93A63",
+      en: { name: "Mehendi & Sangeet", day: "Thursday, 15 April", time: "7 in the evening", wear: "Pink or green, and dancing shoes" },
+      gu: { name: "મહેંદી અને સંગીત", day: "ગુરુવાર, ૧૫ એપ્રિલ", time: "સાંજે ૭:૦૦ વાગ્યે", wear: "ગુલાબી કે લીલા રંગનાં વસ્ત્રો" } },
+    { icon: "mandap", start: "2027-04-16T10:30", end: "2027-04-16T14:00", wear: "#A8233F",
+      en: { name: "Hast Melap", day: "Friday, 16 April", time: "10:30 in the morning, lunch after", wear: "Traditional wear" },
+      gu: { name: "હસ્તમેળાપ", day: "શુક્રવાર, ૧૬ એપ્રિલ", time: "સવારે ૧૦:૩૦ વાગ્યે, પછી ભોજન", wear: "પરંપરાગત પોશાક" } }
   ],
   order: { en: "bride-first", gu: "bride-first" },
   text: {
     en: {
-      title: "Ami & Amit · Wedding Invitation",
-      opTop: "A photograph, for you", develop: "Tap to develop the print", sig: "Ami & Amit",
+      title: "Hetvi & Yash · Wedding Invitation",
+      opTop: "A photograph, for you", develop: "Tap to develop the print", sig: "Hetvi & Yash",
       heroTop: "Shubh Vivah",
-      bride: "Ami", groom: "Amit", ampWord: "&",
+      bride: "Hetvi", groom: "Yash", ampWord: "&",
       bridePre: "Our daughter", groomPre: "Our son",
-      brideParents: "Smt. Nisha & Shri Mahesh Shah", groomParents: "Smt. Kalpana & Shri Rajesh Patel",
+      brideParents: "Smt. Bhavna & Shri Nitin Vora", groomParents: "Smt. Rekha & Shri Dilip Trivedi",
       brideRel: "daughter of", groomRel: "son of",
-      heroAlt: "Ami and Amit together", venueAlt: "The wedding lawns", closingAlt: "Ami and Amit walking away together",
-      printCap: "Rajkot, 2026", venueCap: "The lawns, a week before",
+      heroAlt: "Hetvi and Yash together", venueAlt: "The wedding lawns", closingAlt: "Hetvi and Yash walking away together",
+      printCap: "Bhavnagar, 2026", venueCap: "The lawns, a week before",
       shloka: "॥ श्री गणेशाय नमः ॥", kankTitle: "The invitation",
       inviteLine: "With the blessings of our elders, we warmly invite you and your family to the wedding of",
-      hostsLbl: "With love,", families: "The Shah and Patel families",
+      hostsLbl: "With love,", families: "The Vora and Trivedi families",
       filmTitle: "How we got here", filmHint: "Five frames from the roll",
-      calMonth: "February 2027", dateKick: "Save the date", dateTitle: "Saturday the thirteenth",
-      mainDate: "Saturday, 13 February 2027", mainTime: "Shubh muhurat at 11:30 in the morning",
+      calMonth: "April 2027", dateKick: "Save the date", dateTitle: "Friday the sixteenth",
+      mainDate: "Friday, 16 April 2027", mainTime: "Shubh muhurat at 10:45 in the morning",
       left: "{d} days to go", leftDone: "Today is the day",
       evKick: "Two days, three gatherings", evTitle: "The celebrations", addCal: "Add to calendar",
-      venueKick: "Where", venueName: "Shubh Mangal Lawns",
-      venueAddress: "7Q76+QMR, Field Marshal Road, Mota Mava", venuePin: "Rajkot, Gujarat 360005", venueCityShort: "Rajkot",
+      venueKick: "Where", venueName: "Neel Baug Lawns",
+      venueAddress: "Waghawadi Road", venuePin: "Bhavnagar, Gujarat 364001", venueCityShort: "Bhavnagar",
       openMaps: "Open in Google Maps",
-      rsvpKick: "Kindly reply by 31 January", rsvpTitle: "Will you join us?",
+      rsvpKick: "Kindly reply by 31 March", rsvpTitle: "Will you join us?",
       fName: "Your name", fComing: "Will you come?", yes: "Yes, we'll be there", no: "Sorry, we can't make it",
       fGuests: "How many of you, including yourself", send: "Send reply on WhatsApp",
       sendNote: "This opens WhatsApp with your reply typed out. You just press send.",
+      sendNotePick: "This opens WhatsApp with your reply typed out. Pick the family's chat and press send.",
       errName: "Add your name so the family knows who is replying.",
-      errNumber: "The RSVP number hasn't been added to this invitation yet.",
       tahukoTitle: "A note from the little ones",
       tahuko: "Didi's wedding is no fun without you. Come early, the dhol starts at ten!",
-      tahukoFrom: "Jiya, Kavya & Dev",
-      seeYou: "See you in Rajkot", closingLine: "Your blessings mean the world to us.",
-      footer: "Made with love for Ami & Amit", langBtn: "ગુ",
-      waYes: "Hello! This is {name}. We'll be at Ami & Amit's wedding, {n} of us.",
-      waNo: "Hello! This is {name}. Sadly we can't make it to Ami & Amit's wedding. Sending our blessings."
+      tahukoFrom: "Krisha, Mahi & Aarav",
+      seeYou: "See you in Bhavnagar", closingLine: "Your blessings mean the world to us.",
+      footer: "Made with love for Hetvi & Yash", langBtn: "ગુ",
+      waYes: "Hello! This is {name}. We'll be at Hetvi & Yash's wedding, {n} of us.",
+      waNo: "Hello! This is {name}. Sadly we can't make it to Hetvi & Yash's wedding. Sending our blessings."
     },
     gu: {
-      title: "અમિ અને અમિત · લગ્ન આમંત્રણ",
-      opTop: "આપના માટે એક છબી", develop: "છબી જોવા સ્પર્શ કરો", sig: "અમિ અને અમિત",
+      title: "હેત્વી અને યશ · લગ્ન આમંત્રણ",
+      opTop: "આપના માટે એક છબી", develop: "છબી જોવા સ્પર્શ કરો", sig: "હેત્વી અને યશ",
       heroTop: "શુભ વિવાહ",
-      bride: "અમિ", groom: "અમિત", ampWord: "&",
+      bride: "હેત્વી", groom: "યશ", ampWord: "&",
       bridePre: "ચિ. સૌ. કાં.", groomPre: "ચિ.",
-      brideParents: "શ્રીમતી નિશા અને શ્રી મહેશ શાહ", groomParents: "શ્રીમતી કલ્પના અને શ્રી રાજેશ પટેલ",
+      brideParents: "શ્રીમતી ભાવના અને શ્રી નીતિન વોરા", groomParents: "શ્રીમતી રેખા અને શ્રી દિલીપ ત્રિવેદી",
       brideRel: "સુપુત્રી:", groomRel: "સુપુત્ર:",
-      heroAlt: "અમિ અને અમિત સાથે", venueAlt: "લગ્ન સ્થળ", closingAlt: "સાથે ચાલતાં અમિ અને અમિત",
-      printCap: "રાજકોટ, ૨૦૨૬", venueCap: "લગ્નનું આંગણું",
+      heroAlt: "હેત્વી અને યશ સાથે", venueAlt: "લગ્ન સ્થળ", closingAlt: "સાથે ચાલતાં હેત્વી અને યશ",
+      printCap: "ભાવનગર, ૨૦૨૬", venueCap: "લગ્નનું આંગણું",
       shloka: "॥ શ્રી ગણેશાય નમઃ ॥", kankTitle: "કંકોત્રી",
       inviteLine: "વડીલોના આશીર્વાદથી અમારા આંગણે ઉજવાતા શુભ લગ્ન પ્રસંગે આપને સહકુટુંબ પધારવા ભાવભર્યું આમંત્રણ છે.",
-      hostsLbl: "નિમંત્રક", families: "શાહ પરિવાર અને પટેલ પરિવાર",
+      hostsLbl: "નિમંત્રક", families: "વોરા પરિવાર અને ત્રિવેદી પરિવાર",
       filmTitle: "અમારી વાર્તા", filmHint: "રોલમાંથી પાંચ છબીઓ",
-      calMonth: "ફેબ્રુઆરી ૨૦૨૭", dateKick: "તારીખ યાદ રાખજો", dateTitle: "શનિવારનો શુભ દિવસ",
-      mainDate: "શનિવાર, ૧૩ ફેબ્રુઆરી ૨૦૨૭", mainTime: "શુભ મુહૂર્ત: સવારે ૧૧:૩૦ વાગ્યે",
+      calMonth: "એપ્રિલ ૨૦૨૭", dateKick: "તારીખ યાદ રાખજો", dateTitle: "શુક્રવારનો શુભ દિવસ",
+      mainDate: "શુક્રવાર, ૧૬ એપ્રિલ ૨૦૨૭", mainTime: "શુભ મુહૂર્ત: સવારે ૧૦:૪૫ વાગ્યે",
       left: "હવે {d} દિવસ બાકી", leftDone: "આજે શુભ દિવસ છે",
       evKick: "બે દિવસ, ત્રણ પ્રસંગ", evTitle: "શુભ પ્રસંગો", addCal: "કૅલેન્ડરમાં ઉમેરો",
-      venueKick: "સ્થળ", venueName: "શુભ મંગલ લૉન્સ",
-      venueAddress: "7Q76+QMR, ફિલ્ડ માર્શલ રોડ, મોટા મવા", venuePin: "રાજકોટ, ગુજરાત ૩૬૦૦૦૫", venueCityShort: "રાજકોટ",
+      venueKick: "સ્થળ", venueName: "નીલ બાગ લૉન્સ",
+      venueAddress: "વાઘાવાડી રોડ", venuePin: "ભાવનગર, ગુજરાત ૩૬૪૦૦૧", venueCityShort: "ભાવનગર",
       openMaps: "Google Maps માં ખોલો",
-      rsvpKick: "૩૧ જાન્યુઆરી સુધીમાં જણાવશો", rsvpTitle: "આપ પધારશો ને?",
+      rsvpKick: "૩૧ માર્ચ સુધીમાં જણાવશો", rsvpTitle: "આપ પધારશો ને?",
       fName: "આપનું નામ", fComing: "આપ આવશો?", yes: "હા, અમે આવીશું", no: "માફ કરશો, નહીં આવી શકીએ",
       fGuests: "આપ સહિત કેટલા લોકો", send: "WhatsApp પર જવાબ મોકલો",
       sendNote: "WhatsApp માં આપનો જવાબ લખાયેલો ખૂલશે. ફક્ત મોકલો દબાવો.",
+      sendNotePick: "WhatsApp માં આપનો જવાબ લખાયેલો ખૂલશે. પરિવારની ચેટ પસંદ કરી મોકલો દબાવો.",
       errName: "કૃપા કરી આપનું નામ લખો.",
-      errNumber: "આ આમંત્રણમાં હજુ RSVP નંબર ઉમેરાયો નથી.",
       tahukoTitle: "ટહુકો",
       tahuko: "મારી દીદીના લગ્નમાં જરૂર જરૂર આવજો, ઢોલ સવારે દસ વાગ્યે વાગશે!",
-      tahukoFrom: "જિયા, કાવ્યા અને દેવ",
-      seeYou: "રાજકોટમાં મળીએ", closingLine: "આપના આશીર્વાદ અમારા માટે અમૂલ્ય છે.",
-      footer: "અમિ અને અમિત માટે પ્રેમથી બનાવેલ", langBtn: "EN",
-      waYes: "નમસ્તે! હું {name}. અમે અમિ અને અમિતના લગ્નમાં આવીશું, કુલ {n} જણ.",
+      tahukoFrom: "ક્રિશા, માહી અને આરવ",
+      seeYou: "ભાવનગરમાં મળીએ", closingLine: "આપના આશીર્વાદ અમારા માટે અમૂલ્ય છે.",
+      footer: "હેત્વી અને યશ માટે પ્રેમથી બનાવેલ", langBtn: "EN",
+      waYes: "નમસ્તે! હું {name}. અમે હેત્વી અને યશના લગ્નમાં આવીશું, કુલ {n} જણ.",
       waNo: "નમસ્તે! હું {name}. માફ કરશો, અમે લગ્નમાં નહીં આવી શકીએ. અમારા આશીર્વાદ."
     }
   }
@@ -657,6 +658,7 @@ const CONFIG = {
   };
 
   /* ---------- render text ---------- */
+  const hasWa = () => /^\d{8,15}$/.test(CONFIG.whatsapp || "");
   function setText(el, v) { el.textContent = v == null ? "" : v; el.classList.toggle("ph", isPh(v)); }
   function render() {
     const t = T(), E = CONFIG.text.en;
@@ -665,7 +667,7 @@ const CONFIG = {
     const bf = CONFIG.order[lang] !== "groom-first";
     const B = { n: t.bride, p: t.brideParents, r: t.brideRel, pre: t.bridePre }, G = { n: t.groom, p: t.groomParents, r: t.groomRel, pre: t.groomPre };
     const [F, S] = bf ? [B, G] : [G, B];
-    const map = Object.assign({}, t, { first: F.n, firstParents: F.p, firstRel: F.r, firstPre: F.pre, second: S.n, secondParents: S.p, secondRel: S.r, secondPre: S.pre });
+    const map = Object.assign({}, t, { sendNote: hasWa() ? t.sendNote : t.sendNotePick }, { first: F.n, firstParents: F.p, firstRel: F.r, firstPre: F.pre, second: S.n, secondParents: S.p, secondRel: S.r, secondPre: S.pre });
     $$("[data-k]").forEach(el => setText(el, map[el.dataset.k]));
     $$("[data-alt]").forEach(el => el.setAttribute("aria-label", map[el.dataset.alt] || ""));
     $("#langBtn").textContent = t.langBtn;
@@ -743,9 +745,8 @@ const CONFIG = {
     const coming = $('input[name="coming"]:checked').value === "yes";
     err.hidden = true;
     if (!name) { err.textContent = t.errName; err.hidden = false; $("#nameF").classList.add("bad"); $("#rName").focus(); return; }
-    if (isPh(CONFIG.whatsapp) || !/^\d{8,15}$/.test(CONFIG.whatsapp)) { err.textContent = t.errNumber; err.hidden = false; return; }
-    const msg = (coming ? t.waYes : t.waNo).replace("{name}", name).replace("{n}", guests);
-    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    const msg = (coming ? t.waYes : t.waNo).replace("{name}", name).replace("{n}", num(guests));
+    window.open(`https://wa.me/${hasWa() ? CONFIG.whatsapp : ""}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
   });
 
   /* ---------- music: soft bells in Raag Yaman over a low drone ---------- */
